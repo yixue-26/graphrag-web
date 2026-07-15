@@ -1,0 +1,17 @@
+[
+  {
+    "key": "operation-dulce",
+    "path": "operation-dulce",
+    "name": "Operation Dulce (sample)",
+    "description": "GraphRAG sample dataset indexed with local Ollama (qwen2.5:14b + nomic-embed-text)",
+    "community_level": 2
+  },
+  {
+    "key": "novel-凡人修仙传",
+    "path": "novel-凡人修仙传",
+    "name": "novel-凡人修仙传)",
+    "description": "GraphRAG sample dataset indexed novel-凡人修仙传",
+    "community_level": 2
+  }
+
+]

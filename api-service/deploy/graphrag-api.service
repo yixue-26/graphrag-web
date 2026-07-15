@@ -1,0 +1,17 @@
+[Unit]
+Description=GraphRAG FastAPI Backend
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/yx/graphrag/api-service
+Environment="DATA_ROOT=/yx/graphrag/projects"
+Environment="GRAPHRAG_API_KEY=ollama"
+Environment="PATH=/yx/graphrag/.venv/bin:/usr/local/bin:/usr/bin"
+ExecStart=/yx/graphrag/.venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8000 --workers 1
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
